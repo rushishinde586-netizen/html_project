@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BASTIAN | Gallery</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <nav class="navbar">
+        <a href="index.html" class="logo">BASTIAN<span>.</span></a>
+        <button class="menu-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="menu.html">Menu</a></li>
+            <li><a class="active" href="gallery.html">Gallery</a></li>
+            <li><a href="contact.html">Contact</a></li>
+            <li><button id="themeToggle" class="theme-btn" aria-label="Toggle dark mode">🌙</button></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <section class="page-banner">
+        <p class="eyebrow">A VISUAL EXPERIENCE</p>
+        <h1>Our Gallery</h1>
+        <p>A glimpse of coffee, food and beautiful moments.</p>
+    </section>
+
+    <section class="section">
+        <div class="gallery-grid">
+            <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=800" alt="Fresh coffee on a cafe table">
+            <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=800" alt="A cup of freshly brewed coffee">
+            <img src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=800" alt="Beautiful cafe interior">
+            <img src="https://images.unsplash.com/photo-1488477181946-6428a0291777?w=800" alt="Delicious dessert served in a cafe">
+            <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=800" alt="Coffee with milk and latte art">
+            <img src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=800" alt="Cozy coffee shop seating">
+            <img src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?w=800" alt="Barista preparing a coffee drink">
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800" alt="Modern cafe dining area">
+        </div>
+
+        <div class="lightbox" id="lightbox">
+            <button id="closeLightbox" aria-label="Close image">×</button>
+            <img id="lightboxImage" src="" alt="Enlarged cafe gallery photograph">
+        </div>
+    </section>
+
+    <section class="section video-section">
+        <div class="section-heading">
+            <p class="eyebrow">EXPERIENCE BASTIAN</p>
+            <h2>A Little Coffee Inspiration</h2>
+        </div>
+
+        <video controls width="100%" poster="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=1000">
+            <source src="cafe-promo.mp4" type="video/mp4">
+            Your browser does not support video playback.
+        </video>
+    </section>
+</main>
+
+<footer>
+    <h2>BASTIAN.</h2>
+    <p>Coffee • Conversations • Comfort</p>
+    <p>© 2026 Bastian Café. All Rights Reserved.</p>
+    <div class="footer-links">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+    </div>
+</footer>
+
+<button id="backToTop" aria-label="Back to top">↑</button>
+<script src="js/script.js"></script>
+</body>
+</html>
